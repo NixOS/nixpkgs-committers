@@ -4,9 +4,8 @@ This repository publicly tracks the [current members](./members) and [changes](.
 of the [Nixpkgs Committers](https://github.com/orgs/nixos/teams/nixpkgs-committers) team,
 whose members have write access to [Nixpkgs](https://github.com/nixos/nixpkgs).
 
-While the [Nixpkgs core team](https://github.com/NixOS/org/blob/main/doc/nixpkgs-core.md) is vacant,
-the Nixpkgs CI team maintain the member list in this repository, as [authorized by the Steering Committee](https://github.com/NixOS/steering-committee/blob/main/vote-logs/0025-nixpkgs-committers-authority-to-nixpkgs-ci.md) ([#129](https://github.com/NixOS/nixpkgs-committers/issues/129)),
-according to the [documented procedures](https://github.com/NixOS/nixpkgs-committers/issues/130).
+The [Nixpkgs core team](https://github.com/NixOS/org/blob/main/doc/nixpkgs-core.md)
+maintains the member list in this repository according to the [documented procedures](https://github.com/NixOS/nixpkgs-committers/issues/82).
 
 ## Committer Responsibilities
 
@@ -64,7 +63,7 @@ Such nominations are also automatically announced in [this issue](/../../issues/
 We will leave applications open for feedback for at least one week before approving a new committer and aim to make a decision within four weeks.
 
 We will review concerns about prospective or existing committers that are raised to us, either publicly in this repository or Nixpkgs or privately.
-Reach out to philip.taron@gmail.com for private matters, or on the [Nixpkgs Zulip](https://nixpkgs.zulipchat.com).
+Reach out to nixpkgs-core@nixos.org for private matters, or on the [Nixpkgs Zulip](https://nixpkgs.zulipchat.com).
 When concerns are sent privately, we will treat the identity of the reporter as confidential, with the exception of involving the community team if we believe the report warrants their review.
 
 When declining an application or removing an existing committer, we will give at least a brief public summary of the reasoning.
