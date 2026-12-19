@@ -70,6 +70,13 @@ When declining an application or removing an existing committer, we will give at
 We may also reach out to the person privately with more detail to give them a chance to discuss candidly outside of the public spotlight.
 To be clear, this is not to avoid transparency, and the recipients are free to publish the correspondence if they wish.
 
+New committers can be accepted by any member of the Nixpkgs Core team after the aforementioned week of feedback, provided above expectations are met.
+As soon as concerns are raised to Nixpkgs Core or a team-member has concerns, the team discusses the matter in private.
+Rejections are never decided by a single core team member.
+
+The Nixpkgs Core team is evaluating options to remove the core-team as arbiter for most cases while giving the inviting user responsibility over the invitee.
+The discussion is happening [in a Zulip thread](https://nixpkgs.zulipchat.com/#narrow/channel/662121-Nixpkgs-core-2027/topic/commit.20bit/with/652972148), we're happy to get input from the community.
+
 ## Removals
 
 ### Inactivity
