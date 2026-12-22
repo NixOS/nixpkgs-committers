@@ -4,9 +4,8 @@ This repository publicly tracks the [current members](./members) and [changes](.
 of the [Nixpkgs Committers](https://github.com/orgs/nixos/teams/nixpkgs-committers) team,
 whose members have write access to [Nixpkgs](https://github.com/nixos/nixpkgs).
 
-While the [Nixpkgs core team](https://github.com/NixOS/org/blob/main/doc/nixpkgs-core.md) is vacant,
-the Nixpkgs CI team maintain the member list in this repository, as [authorized by the Steering Committee](https://github.com/NixOS/steering-committee/blob/main/vote-logs/0025-nixpkgs-committers-authority-to-nixpkgs-ci.md) ([#129](https://github.com/NixOS/nixpkgs-committers/issues/129)),
-according to the [documented procedures](https://github.com/NixOS/nixpkgs-committers/issues/130).
+The [Nixpkgs core team](https://github.com/NixOS/org/blob/main/doc/nixpkgs-core.md)
+maintains the member list in this repository according to the [documented procedures](https://github.com/NixOS/nixpkgs-committers/issues/82).
 
 ## Committer Responsibilities
 
@@ -64,12 +63,19 @@ Such nominations are also automatically announced in [this issue](/../../issues/
 We will leave applications open for feedback for at least one week before approving a new committer and aim to make a decision within four weeks.
 
 We will review concerns about prospective or existing committers that are raised to us, either publicly in this repository or Nixpkgs or privately.
-Reach out to philip.taron@gmail.com for private matters, or on the [Nixpkgs Zulip](https://nixpkgs.zulipchat.com).
+Reach out to nixpkgs-core@nixos.org for private matters, or on the [Nixpkgs Zulip](https://nixpkgs.zulipchat.com).
 When concerns are sent privately, we will treat the identity of the reporter as confidential, with the exception of involving the community team if we believe the report warrants their review.
 
 When declining an application or removing an existing committer, we will give at least a brief public summary of the reasoning.
 We may also reach out to the person privately with more detail to give them a chance to discuss candidly outside of the public spotlight.
 To be clear, this is not to avoid transparency, and the recipients are free to publish the correspondence if they wish.
+
+New committers can be accepted by any member of the Nixpkgs Core team after the aforementioned week of feedback, provided above expectations are met.
+As soon as concerns are raised to Nixpkgs Core or a team-member has concerns, the team discusses the matter in private.
+Rejections are never decided by a single core team member.
+
+The Nixpkgs Core team is evaluating options to remove the core-team as arbiter for most cases while giving the inviting user responsibility over the invitee.
+The discussion is happening [in a Zulip thread](https://nixpkgs.zulipchat.com/#narrow/channel/662121-Nixpkgs-core-2027/topic/commit.20bit/with/652972148), we're happy to get input from the community.
 
 ## Removals
 
